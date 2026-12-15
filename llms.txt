@@ -1,0 +1,19 @@
+# shipment-page-change-watch
+
+> A Python shipment page watcher that diffs scraped content and emails meaningful changes.
+
+## What this repository proves
+
+User outcome: A focused logistics watcher with a tested diff decision and typed request model.
+Use case: shipment change alerts
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: web.scrape, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_shipment_watch.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
